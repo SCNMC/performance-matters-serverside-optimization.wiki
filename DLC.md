@@ -38,6 +38,8 @@ Ik ben begonnen door mijn css te gaan minifyen. Dit heb ik gedaan door het gebru
 
 ### Caching 
 
+Ik heb gebruikt gemaakt van caching. Ik heb het ingesteld op 1 dag omdat de projecten het enige is dat dynamisch word ingeladen. Dit word niet vaak gebruikt vandaar dat ik de caching op 1 dag heb gezet.
+
 ### Compression
 
 ### Responsive images 
