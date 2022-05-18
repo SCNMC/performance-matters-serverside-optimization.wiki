@@ -43,6 +43,8 @@ Ik heb gebruikt gemaakt van caching. Ik heb het ingesteld op 1 dag omdat de proj
 ### Compression
 
 ### Responsive images 
+Ik heb om de breakpoints te bepalen een breakpoint generator gebruikt. Die heeft voor mij de breakpoints bepaald van de afbeeldingen. Hierna heb ik gebruikt gemaakt van https://squoosh.app/. Met deze tool heb ik mijn afbeelding kleiner gemaakt maar tegelijk de kwaliteit van de afbeelding optimaal gehouden
+
 
 <img width="708" alt="Schermafbeelding 2022-05-18 om 19 08 24" src="https://user-images.githubusercontent.com/90189750/169101570-c061e830-1d4c-41de-adda-a3087a4a40b6.png">
 
