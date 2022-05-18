@@ -33,7 +33,16 @@ Afiv word momenteel alleen maar op een paar browsers ondersteund. Daarom heb ik 
 
 ## ⚒️ Bouwen 
 
+### Minifying
+Ik ben begonnen door mijn css te gaan minifyen. Dit heb ik gedaan door het gebruik van Postcss, cssnano en autoprefix. De bestanden die zijn geminifyed zijn nu 1 regel met alle css die hiervoor gebruikt was. De bestanden (styles.css en header.css) zijn van 266b en 265b naar 10.3kb en 2.1kb gegaan. Dit scheelt al weer wat bites die ingeladen moeten worden.
 
+### Caching 
+
+### Compression
+
+### Responsive images 
+
+<img width="708" alt="Schermafbeelding 2022-05-18 om 19 08 24" src="https://user-images.githubusercontent.com/90189750/169101570-c061e830-1d4c-41de-adda-a3087a4a40b6.png">
 
  
  
