@@ -64,4 +64,7 @@ Dit is een voorbeeld van code die ik heb gebruikt om responsive images te implem
 ## 🖥️ Integreren 
 
 
-## ✅ Testen  
+## ✅ Testen 
+
+Alle testresultaten zijn hier te vinden:
+
