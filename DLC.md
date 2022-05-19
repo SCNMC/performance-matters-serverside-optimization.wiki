@@ -36,17 +36,27 @@ Afiv word momenteel alleen maar op een paar browsers ondersteund. Daarom heb ik 
 ### Minifying
 Ik ben begonnen door mijn css te gaan minifyen. Dit heb ik gedaan door het gebruik van Postcss, cssnano en autoprefix. De bestanden die zijn geminifyed zijn nu 1 regel met alle css die hiervoor gebruikt was. De bestanden (styles.css en header.css) zijn van 266b en 265b naar 10.3kb en 2.1kb gegaan. Dit scheelt al weer wat bites die ingeladen moeten worden.
 
+
+<img width="590" alt="Schermafbeelding 2022-05-19 om 14 15 33" src="https://user-images.githubusercontent.com/90189750/169291060-2aec05f7-5bdd-4bcc-a0b6-b996cec02a3f.png">
+
+Dit is een voorbeeld van code die ik heb gebruikt voor het minifyen van mijn CSS bestanden.
+
 ### Caching 
 
 Ik heb gebruikt gemaakt van caching. Ik heb het ingesteld op 1 dag omdat de projecten het enige is dat dynamisch word ingeladen. Dit word niet vaak gebruikt vandaar dat ik de caching op 1 dag heb gezet.
 
 ### Compression
 
-### Responsive images 
-Ik heb om de breakpoints te bepalen een breakpoint generator gebruikt. Die heeft voor mij de breakpoints bepaald van de afbeeldingen. Hierna heb ik gebruikt gemaakt van https://squoosh.app/. Met deze tool heb ik mijn afbeelding kleiner gemaakt maar tegelijk de kwaliteit van de afbeelding optimaal gehouden
+Voor het het gebruik van compression heb ik de npm compression package gebruikt. Dit was simpel te gebruiken omdat dit maar een paar regels code is. 
 
+### Responsive images 
+
+Ik heb om de breakpoints te bepalen een breakpoint generator gebruikt. Die heeft voor mij de breakpoints bepaald van de afbeeldingen. Hierna heb ik gebruikt gemaakt van https://squoosh.app/. Met deze tool heb ik mijn afbeelding kleiner gemaakt maar tegelijk de kwaliteit van de afbeelding optimaal gehouden. 
+Afiv is nog een vrij nieuwe image format dat niet overal ondersteund word. Daarom heb ik ook gebruik gemaakt van webp en jpg. Wanneer afiv niet ondersteund word zal eerst de webp image ingeladen worden. Mocht webp niet ondersteund worden dan zal als laatste het jpg format ingeladen worden.
 
 <img width="708" alt="Schermafbeelding 2022-05-18 om 19 08 24" src="https://user-images.githubusercontent.com/90189750/169101570-c061e830-1d4c-41de-adda-a3087a4a40b6.png">
+
+Dit is een voorbeeld van code die ik heb gebruikt om responsive images te implementeren. De images worden op volgorde ingeladen. Ik heb ervoor gezorgd dat de grootte van het bestand steed kleiner is afhankelijk van de size van de image.
 
  
  
